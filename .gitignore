@@ -1,0 +1,9 @@
+_build/
+*.install
+.merlin
+
+# Class files produced by `-jvm` that land in the project root
+*.class
+
+# macOS
+.DS_Store
